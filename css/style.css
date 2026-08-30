@@ -304,7 +304,10 @@ button {
 .product-info ul {
   color: var(--muted);
   font-weight: bold;
-  list-style: none;
+}
+
+.container-li {
+  margin-left: 16px;
 }
 
 .product-info p:not(.product-tag) {
